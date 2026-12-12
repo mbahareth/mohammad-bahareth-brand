@@ -1,3 +1,39 @@
+/* Mohammad Bahareth 2.0 · Use --mb-* for new personal materials.
+   Import fonts.css separately for locally hosted IBM Plex Sans Arabic.
+   These variables do not apply any global page styles. */
+:root {
+  --mb-ink: #090909;
+  --mb-paper: #F4F7F5;
+  --mb-muted: #AAB5B0;
+  --mb-border: #2F3935;
+  --mb-teal: #19AAA7;
+  --mb-emerald: #48C184;
+  --mb-font: "IBM Plex Sans Arabic", sans-serif;
+  --mb-leading: 1.6;
+}
+
+:root,
+[data-mb-theme="light"] {
+  --mb-background: var(--mb-paper);
+  --mb-text: var(--mb-ink);
+  --mb-secondary: var(--mb-border);
+  --mb-link: var(--mb-ink);
+  --mb-focus: var(--mb-ink);
+  --mb-button: var(--mb-ink);
+  --mb-button-text: var(--mb-paper);
+}
+
+[data-mb-theme="dark"] {
+  --mb-background: var(--mb-ink);
+  --mb-text: var(--mb-paper);
+  --mb-secondary: var(--mb-muted);
+  --mb-link: var(--mb-teal);
+  --mb-focus: var(--mb-emerald);
+  --mb-button: var(--mb-emerald);
+  --mb-button-text: var(--mb-ink);
+}
+
+/* Compatibility only · 1.3 values stay stable for existing templates. */
 :root {
   --bahareth-black: #101213;
   --bahareth-charcoal: #1b1e1f;

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 156" width="1080" height="156" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammad Bahareth · Personal palette</title>
+  <desc id="desc">Six swatches from left to right. ink #090909, paper #F4F7F5, muted #AAB5B0, border #2F3935, teal #19AAA7, emerald #48C184.</desc>
+  <g transform="translate(0 0)">
+    <rect width="180" height="156" fill="#090909"/>
+    <g fill="#F4F7F5" font-family="IBM Plex Sans Arabic, sans-serif">
+      <text x="16" y="96" font-size="22" font-weight="600">Ink</text>
+      <text x="16" y="128" font-size="21">#090909</text>
+    </g>
+  </g>
+  <g transform="translate(180 0)">
+    <rect width="180" height="156" fill="#F4F7F5"/>
+    <g fill="#090909" font-family="IBM Plex Sans Arabic, sans-serif">
+      <text x="16" y="96" font-size="22" font-weight="600">Paper</text>
+      <text x="16" y="128" font-size="21">#F4F7F5</text>
+    </g>
+  </g>
+  <g transform="translate(360 0)">
+    <rect width="180" height="156" fill="#AAB5B0"/>
+    <g fill="#090909" font-family="IBM Plex Sans Arabic, sans-serif">
+      <text x="16" y="96" font-size="22" font-weight="600">Muted</text>
+      <text x="16" y="128" font-size="21">#AAB5B0</text>
+    </g>
+  </g>
+  <g transform="translate(540 0)">
+    <rect width="180" height="156" fill="#2F3935"/>
+    <g fill="#F4F7F5" font-family="IBM Plex Sans Arabic, sans-serif">
+      <text x="16" y="96" font-size="22" font-weight="600">Border</text>
+      <text x="16" y="128" font-size="21">#2F3935</text>
+    </g>
+  </g>
+  <g transform="translate(720 0)">
+    <rect width="180" height="156" fill="#19AAA7"/>
+    <g fill="#090909" font-family="IBM Plex Sans Arabic, sans-serif">
+      <text x="16" y="96" font-size="22" font-weight="600">Teal</text>
+      <text x="16" y="128" font-size="21">#19AAA7</text>
+    </g>
+  </g>
+  <g transform="translate(900 0)">
+    <rect width="180" height="156" fill="#48C184"/>
+    <g fill="#090909" font-family="IBM Plex Sans Arabic, sans-serif">
+      <text x="16" y="96" font-size="22" font-weight="600">Emerald</text>
+      <text x="16" y="128" font-size="21">#48C184</text>
+    </g>
+  </g>
+</svg>

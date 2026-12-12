@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "updated": "2026-12-12",
+  "name": {
+    "en": "Mohammad Bahareth",
+    "ar": "محمد باحارث"
+  },
+  "handle": "@mbahareth",
+  "framework": "Goal Model Canvas™",
+  "bookCountWording": {
+    "en": "more than 70 books",
+    "ar": "أكثر من 70 كتابًا"
+  },
+  "aiSocialDisclosure": "هذا المحتوى تم إنشاؤه عبر الذكاء الصناعي",
+  "properties": {
+    "personal_en": {
+      "display": "MohammadBahareth.com",
+      "url": "https://mohammadbahareth.com/"
+    },
+    "personal_ar": {
+      "display": "MohammadBahareth.sa",
+      "url": "https://mohammadbahareth.sa/"
+    },
+    "publishing": {
+      "display": "mbahareth.pub.sa",
+      "url": "https://mbahareth.pub.sa/",
+      "verifyBeforeUse": true,
+      "catalogueFallback": "https://mohammadbahareth.com/books"
+    },
+    "advisory": {
+      "display": "Bahareth.com.sa",
+      "url": "https://bahareth.com.sa/"
+    },
+    "dyslexia": {
+      "display": "Dyslexia.sa",
+      "url": "https://dyslexia.sa/"
+    },
+    "space_resources": {
+      "display": "Space.org.sa",
+      "url": "https://space.org.sa/"
+    }
+  },
+  "bookingBase": "https://meet.mohammadbahareth.com",
+  "palette": {
+    "ink": "#090909",
+    "paper": "#F4F7F5",
+    "muted": "#AAB5B0",
+    "border": "#2F3935",
+    "teal": "#19AAA7",
+    "emerald": "#48C184"
+  },
+  "font": {
+    "family": "IBM Plex Sans Arabic",
+    "files": {
+      "400": "assets/fonts/IBMPlexSansArabic-Regular.ttf",
+      "600": "assets/fonts/IBMPlexSansArabic-SemiBold.ttf",
+      "700": "assets/fonts/IBMPlexSansArabic-Bold.ttf"
+    }
+  },
+  "marks": {
+    "personal": {
+      "source": "https://mohammadbahareth.com/mb-logo-light.svg",
+      "localFile": null,
+      "background": "dark",
+      "fallback": "typeset-name"
+    },
+    "podcast": {
+      "localFile": null,
+      "requireVerifiedSource": true
+    }
+  },
+  "canvasesPx": {
+    "feed": [
+      1080,
+      1350
+    ],
+    "story": [
+      1080,
+      1920
+    ]
+  }
+}

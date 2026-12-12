@@ -1,86 +1,71 @@
-# Identity lock
+# Identity, bylines and sources
 
-Version 1.1 · 23 October 2026
+**Version 2.0 · 12 December 2026** · [العربية](arabic.md)
 
-This file is the legal and visual name plate. Do not expand it with invented content. Prefer confirmation from official properties plus independent public sources.
+Use **Mohammad Bahareth** in English and **محمد باحارث** in Arabic. Preserve the spelling in bylines, credits, alt text, metadata and filenames intended for display. Omit honorifics, nicknames, middle names and job titles from the name line. On a title page, give the work's title priority and place the author on a separate line.
 
-## Name
+## Ready-to-use copy
 
-- English — Mohammad Bahareth
-- Arabic — محمد باحارث
-- Do not insert middle names, honorifics, or nicknames on covers, footers, or bylines unless the user explicitly overrides for that one file
-- Do not use Abu Naruto or unconfirmed titles on branded PDF covers unless the user explicitly overrides this lock for that one file
+**Short byline**
 
-## Official properties
+> Mohammad Bahareth  
+> Saudi author and strategist
 
-Write exactly (no scheme, no trailing slash, no www. unless context requires):
+> محمد باحارث  
+> كاتب ومفكر استراتيجي سعودي
 
-```
-MohammadBahareth.com
-MohammadBahareth.sa
-Bahareth.com.sa
-Dyslexia.sa
-Space.org.sa
-```
+**Speaker introduction**
 
-Rules
+> Mohammad Bahareth is a Saudi author, strategist and TEDx speaker based in Jeddah. He has written more than 70 books and created the Goal Model Canvas™. His work explores how people make decisions, set goals and learn in different ways.
 
-- No `https://`
-- No trailing slash
-- Same casing every time
-- Stays LTR even inside Arabic footers
-- Choose the most relevant property for the asset (primary English market-entry: MohammadBahareth.com; Arabic official: MohammadBahareth.sa; private advisory: Bahareth.com.sa; dyslexia: Dyslexia.sa; space: Space.org.sa)
-- These are primary sources. Cross-check claims against independent sources (news, profiles, published works) when expanding beyond core lockups. Do not treat any single site as the sole source of truth.
+> محمد باحارث كاتب ومفكر استراتيجي سعودي يقيم في جدة، ومتحدث في TEDx. ألّف أكثر من 70 كتابًا وابتكر نموذج الأهداف Goal Model Canvas™. يتناول في أعماله كيف نتخذ قراراتنا ونحدّد أهدافنا، وكيف تختلف طرق التعلّم من شخص إلى آخر.
 
-## Approved descriptors
+**Choose one relevant credit**
 
-Prefer these factual lines on covers, closing lockups, and PDF bylines (verify currency):
+| Subject | English | العربية |
+|---|---|---|
+| Strategy | Creator of the Goal Model Canvas™ | مبتكر نموذج الأهداف Goal Model Canvas™ |
+| Speaking | TEDxJeddah speaker | متحدث في TEDxJeddah |
+| Learning differences | Neurodiversity advocate | مناصر للتنوع العصبي |
+| Media | Saudi author and media professional | كاتب وإعلامي سعودي |
 
-```
-Best Selling Author
-Business Consultant of the Year
-Creator of the Goal Model Canvas™
-```
+## Pick one destination
 
-Additional verified descriptors may be used in longer bios or channel-appropriate lockups:
+| Publisher or purpose | Display and link | Rule |
+|---|---|---|
+| Personal, international | [MohammadBahareth.com](https://mohammadbahareth.com/) | English profile, speaking, research and strategy |
+| Personal, Saudi | [MohammadBahareth.sa](https://mohammadbahareth.sa/) | Arabic profile, speaking and local media |
+| Books and editions | `mbahareth.pub.sa` | Check that the publishing site opens before linking. If unavailable, use the [book catalogue](https://mohammadbahareth.com/books). Verify the title, language and edition. |
+| Private advisory | [Bahareth.com.sa](https://bahareth.com.sa/) | Preserve the office identity. Check availability separately. |
+| Dyslexia Waqf | [Dyslexia.sa](https://dyslexia.sa/) | Use the waqf's own assets and language. |
+| Space resources | [Space.org.sa](https://space.org.sa/) | Keep project and research status clear. |
 
-- Dyslexia advocate / neurodiversity advocate
-- Space advocate / founder of space initiatives
-- Forbes Business Council member
-- Harvard-certified in executive education
-- Author of 100+ books / prolific author
-- Strategic advisor focused on Saudi market entry and high-stakes decisions
+Show the host as written, without a scheme, www or final slash. Use the full HTTPS address as the link target. Keep domains, handles, email and Latin names in isolated left-to-right spans within Arabic text. Choose the publisher's own destination before choosing the language.
 
-Do not add without confirmation
+For a booking request, check the current event and use its verified TidyCal link under [meet.mohammadbahareth.com](https://meet.mohammadbahareth.com/). The booking host is separate from the identity footer. A biography or calendar page cannot establish availability. As of this edition the [press kit](https://mohammadbahareth.com/press-kit) describes speaking and media requests as individually reviewed. Avoid offering new general consulting contracts without an updated statement.
 
-- Unheld offices or government relationships
-- Client lists
-- Extra awards beyond verified ones
-- “Founding Partner” or firm titles on visual covers (unless user overrides for that artifact)
-- Follower counts or fabricated metrics
+## Evidence for editorial use
 
-Those belong in a separate professional bio when the user asks for market-entry or detailed copy, not forced onto the visual brand lockup.
+Use the record closest to the claim. For new material claims, compare the relevant official property with the original issuer, publisher or independent record. Save the URL, review date and supported wording with the draft. Where sources disagree, narrow the wording or omit the claim.
 
-## Copyright
+| Source checked for this edition | Wording it supports |
+|---|---|
+| [Author profile](https://mohammadbahareth.com/about) and [catalogue](https://mohammadbahareth.com/books) | Use “more than 70 books” if a count is necessary. Avoid adding formats or translations to inflate a title count. |
+| [Framework page](https://mohammadbahareth.com/goal-model-canvas) and [Arabic profile](https://mohammadbahareth.sa/) | Use Goal Model Canvas™ exactly. Keep the ™ with Canvas, including in Arabic text. |
+| [TEDx Talks recording](https://www.youtube.com/watch?v=TDlrSyJ8nLE) | TEDxJeddah speaker. Keep the event name. An upload date does not establish the event date. |
+| [Forbes Business Council profile](https://www.forbes.com/councils/forbesbusinesscouncil/people/mohammadbahareth/) | Use “Forbes Councils contributor” or “former Forbes Councils member” when relevant. Recheck before describing a current membership. |
+| [Press kit and byline directory](https://mohammadbahareth.com/press-kit) | Refer to specific writing for Inc. Arabia or other outlets. Confirm current titles against the publication before asserting a staff role. |
 
-Every PDF footer and last page
+For awards, record the issuer, category, year and precise result. Keep a nomination, shortlist, ranking and win distinct. For bestseller claims, retain the retailer, title, category, date and evidence. Keep unsupported rankings, affiliations, certifications, client names, government ties and endorsement logos off the artwork.
 
-English
+## Rights line
 
-```
-© 2026 Mohammad Bahareth. All rights reserved.
-[Relevant official property]
-```
+For a new personal PDF, include the correct publication year, rights holder and relevant property on every page, including the cover and closing page. Keep existing rights statements on earlier editions. Examples for 2026 follow.
 
-Arabic or bilingual PDFs
+> © 2026 Mohammad Bahareth. All rights reserved.  
+> MohammadBahareth.com
 
-```
-© ٢٠٢٦ محمد باحارث. جميع الحقوق محفوظة.
-[Relevant official property]
-```
+> © 2026 محمد باحارث. جميع الحقوق محفوظة.  
+> MohammadBahareth.sa
 
-`©`, the year digits in the English line, “All rights reserved”, and the URL stay LTR.
-
-## Public content rule (X and news-style posts)
-
-When this brand system is applied to X or news posts that the user will publish as generated content, keep the account mention `@mbahareth` and the disclosure footer the user already requires for that channel. Do not put that disclosure on print PDF covers unless asked.
+Keep the copyright symbol and year together. Use a separate LTR line for the domain. Preserve supplied trademark symbols and source credits. Use an organization's own rights line when it is the publisher.
